@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+client_secrets.json
+token.json
+
+# Generated outputs
+automation_steps/
+automation_steps_*/
+SS/
+tmp/
+
+# Resume PDFs (generated, contain personal data)
+*.pdf
+*.tex.aux
+*.tex.log
+
+# Job data CSVs (runtime outputs — contain personal/company data)
+*.csv
+
+# Auth / session tokens
+*.pkl
+reddit_session.json
+
+# Node
+node_modules/
+package-lock.json
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

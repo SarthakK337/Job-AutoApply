@@ -1,0 +1,1239 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Khokhar - Senior Product Analyst</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            font-size: 10pt;
+            line-height: 1.4;
+            color: #333;
+            background-color: #fff;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 1.2cm;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 15px;
+        }
+
+        .name {
+            font-size: 24pt;
+            font-weight: 900;
+            color: #2c5aa0;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-size: 14pt;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 9pt;
+            color: #555;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 14pt;
+            font-weight: 700;
+            color: #2c5aa0;
+            margin-bottom: 10px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #2c5aa0;
+            text-transform: uppercase;
+        }
+
+        .summary {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .links {
+            margin-top: 10px;
+        }
+
+        .links p {
+            margin-bottom: 5px;
+        }
+
+        .links a {
+            color: #2c5aa0;
+            text-decoration: none;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .skills-list {
+            margin-left: 0;
+        }
+
+        .skills-list li {
+            margin-bottom: 5px;
+            list-style: none;
+        }
+
+        .company {
+            margin-bottom: 20px;
+        }
+
+        .company-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+        }
+
+        .company-left {
+            flex: 1;
+        }
+
+        .company-name {
+            font-size: 12pt;
+            font-weight: 700;
+            color: #2c5aa0;
+        }
+
+        .position {
+            font-size: 11pt;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .location-date {
+            font-size: 9pt;
+            color: #666;
+            text-align: right;
+        }
+
+        .project-info {
+            background-color: #f8f9fa;
+            padding: 8px;
+            margin: 10px 0;
+            border-left: 3px solid #2c5aa0;
+        }
+
+        .project-title {
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .project-tech {
+            font-size: 9pt;
+            color: #666;
+            font-style: italic;
+        }
+
+        .responsibilities, .achievements {
+            margin-top: 10px;
+        }
+
+        .subsection-title {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #2c5aa0;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #ddd;
+            margin: 15px 0;
+        }
+
+        .project {
+            margin-bottom: 20px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+
+        .project-name {
+            font-size: 10.5pt;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .project-link {
+            font-size: 9pt;
+            color: #2c5aa0;
+            text-decoration: none;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        .education-item {
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 3px;
+        }
+
+        .institution {
+            font-weight: 600;
+            color: #2c5aa0;
+        }
+
+        .degree-grade {
+            display: flex;
+            justify-content: space-between;
+            font-size: 9pt;
+            color: #666;
+        }
+
+        .certifications li {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 3px;
+            list-style: none;
+        }
+
+        .cert-name {
+            color: #333;
+        }
+
+        .cert-provider {
+            color: #666;
+            font-style: italic;
+        }
+
+        strong {
+            color: #2c5aa0;
+        }
+
+        @media print {
+            body {
+                padding: 0.5cm;
+                max-width: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .company-header, .project-header, .education-header {
+                flex-direction: column;
+            }
+            
+            .location-date {
+                text-align: left;
+                margin-top: 5px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">Sarthak Khokhar</div>
+        <div class="tagline">Senior Product Analyst</div>
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>khokhar.sarthak.k1412@gmail.com</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91-8849256374</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Bangalore, India</span>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-linkedin"></i>
+                <span>linkedin.com/in/sarthak-khokhar</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Summary</div>
+        <div class="summary">
+            Experienced Product Analyst at Start.io, a leading Ad-Tech company. Specializing in data analytics, modelling, and visualization with 4 years of experience. Proficient in statistical analysis, A/B testing, ETL processes, and developing dashboards using SQL, Python (Pandas), Excel, and Tableau. Known for strong problem-solving skills and meeting deadlines in high-pressure environments.
+        </div>
+        <div class="links">
+            <p><strong>LinkedIn: </strong><a href="https://www.linkedin.com/in/sarthak-khokhar/">https://www.linkedin.com/in/sarthak-khokhar/</a></p>
+            <p><strong>GitHub: </strong><a href="https://github.com/SarthakK337">https://github.com/SarthakK337</a></p>
+            <p><strong>Kaggle: </strong><a href="https://www.kaggle.com/sarthakkhokhar">https://www.kaggle.com/sarthakkhokhar</a></p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <ul class="skills-list">
+            <li><strong>Languages: </strong>SQL, Python (Pandas, Numpy), Excel (pivot tables, VLook-up, graphs), DAX, Excel VBA, R Studio, GenAI, Agentic-AI</li>
+            <li><strong>Visualization: </strong>MS Excel, Tableau, Python(Matplotlib, Dash), Power BI</li>
+            <li><strong>Tools: </strong>Vertica, DBeaver, Jupyter Notebook, Gitlab, Github, Jenkins, Pycharm</li>
+            <li><strong>ML Models: </strong>Linear Regression, ARIMA, SARIMA, Prophet, XGBoost</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Experience</div>
+        
+        <div class="company">
+            <div class="company-header">
+                <div class="company-left">
+                    <div class="company-name">Start.io</div>
+                    <div class="position">Senior Product Analyst</div>
+                </div>
+                <div class="location-date">
+                    <div>Tel Aviv, Israel • Remote</div>
+                    <div>Oct 2023 -- Till now</div>
+                </div>
+            </div>
+
+            <div class="responsibilities">
+                <div class="subsection-title">Responsibilities</div>
+                <ul>
+                    <li>Collaborated with <strong>Data Science, Product managers, and Engineering teams</strong> to implement algorithms and develop features via <strong>A/B testing</strong>, improving the <strong>RTB protocol</strong> and driving product innovation.</li>
+                    <li>Designed <strong>Tableau</strong> dashboards and alerts integrated with <strong>Jenkins and data pipelines (ETL)</strong> to monitor key business metrics, troubleshoot issues, and ensure data accuracy.</li>
+                    <li>Took initiative to recommend and design analytical tools, like <strong>A/B test automation</strong>, to aid product managers in making data-driven decisions and improving operations.</li>
+                </ul>
+            </div>
+
+            <div class="achievements">
+                <div class="subsection-title">Achievements</div>
+                <ul>
+                    <li>Led an <strong>A/B test</strong> for <strong>multi-size ad support feature</strong>, driving a <strong>15% uplift in revenue and 17% profit increase</strong>; delivered actionable advertiser-level insights by excluding underperformers, ensuring scalable rollout.</li>
+                    <li>Identified <strong>loss-making apps through performance analysis</strong> and implemented blocking strategies, resulting in <strong>~5%-7% cost savings</strong> and improved overall campaign profitability.</li>
+                    <li>Initiated the update of the quarterly revenue method, enhancing finance team planning with a <strong>fbProphet</strong> model achieving <strong>72% R2</strong> and <strong>4.8% MAPE</strong>.</li>
+                    <li>Proposed a product to empower publishers, leveraging consulting industry experience, fostering a win-win situation for publishers and start.io.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="company">
+            <div class="company-header">
+                <div class="company-left">
+                    <div class="company-name">Kantar</div>
+                    <div class="position">Senior Business Analyst • Team Lead</div>
+                </div>
+                <div class="location-date">
+                    <div>Bangalore, India</div>
+                    <div>Oct 2021 -- Oct 2023</div>
+                </div>
+            </div>
+
+            <div class="project-info">
+                <div class="project-title">Car Manufacturer, USA</div>
+                <div class="project-tech">Python (Pandas, Numpy), Excel, Power BI, R-Studio, Machine learning</div>
+            </div>
+
+            <ul>
+                <li>Proficient in <strong>ETL</strong> using <strong>SQL, Alteryx, Python, and Pandas</strong> with effective time management, task prioritization, and meeting deadlines.</li>
+                <li>Skilled in conducting <strong>Time Series Analysis</strong> using <strong>Machine Learning</strong> techniques such as <strong>Linear Regression and Logistic Regression</strong>, and significance testing to evaluate the impact of marketing and promotional activities on sales.</li>
+                <li>Develop automated dashboards in <strong>MS Excel and Power BI</strong>, enhancing operational efficiency and time management.</li>
+                <li>Proficient in A/B testing to assess media impact on sales, facilitating data-driven decision-making.</li>
+                <li>Experienced in managing end-to-end analytics projects, optimizing media strategies, and maximizing sales through data-driven insights, statistical analysis, experimentation, test design, and structured solution development.</li>
+                <li>Quick-thinker and fast learner with a wide range of general knowledge, and efficient task scheduling.</li>
+            </ul>
+
+            <div class="achievements">
+                <div class="subsection-title">Achievements</div>
+                <ul>
+                    <li>Contributed to a <strong>43.73% increase in sales and revenue</strong> and a <strong>49.57% growth in EBITDA</strong> in Q3 2021 by developing and presenting visualization dashboards to clients.</li>
+                    <li>Created a time-saving product, reducing operational time by <strong>75%</strong> and improving team efficiency and accuracy.</li>
+                    <li>Led a team to optimize processes using new-age technologies such as <strong>Python, SQL, Excel VBA, and R Studio</strong>, resulting in a reduction of team size from <strong>8 to 6 members</strong> and increased efficiency.</li>
+                    <li>Expertise in SQL, data visualization, project management, large datasets, Python analysis, and advanced Excel. Effective communication and collaboration.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="project">
+            <div class="project-header">
+                <div class="project-name">Data Analyst - AI Agent</div>
+                <a href="https://deepsight.streamlit.app/" class="project-link"><strong>Link:</strong> Web App</a>
+            </div>
+            <ul>
+                <li>Created a <strong>self-service conversational analytics platform</strong> that enabled non-technical users to analyze datasets via natural language, reducing reliance on manual <strong>SQL/Python queries</strong>.</li>
+                <li>Accelerated <strong>data-driven decision</strong> making by integrating LLM-powered agents for query clarification, automated code generation, and interactive dashboard creation.</li>
+                <li>Improved <strong>analysis efficiency and accuracy</strong> through automated data validation, session state management, and reproducible logging of all interactions.</li>
+                <li>Delivered a scalable framework that <strong>democratizes data insights</strong>, empowering stakeholders to quickly explore patterns and generate actionable insights from raw CSV data.</li>
+            </ul>
+        </div>
+
+        <div class="project">
+            <div class="project-header">
+                <div class="project-name">Dashboard Builder - AI Agent</div>
+                <a href="https://dashbuilder.streamlit.app/" class="project-link"><strong>Link:</strong> Web App</a>
+            </div>
+            <ul>
+                <li>Built a Streamlit multimodal analytics app (Dashboard / Assistant / Analyst) that converts CSVs into interactive dashboards, runnable analyses, or natural-language answers</li>
+                <li>Integrated Gemini LLM to auto-generate mode-specific Python/Plotly code and data insights with session-state context.</li>
+                <li>Implemented data validation, type detection, sandboxed code execution, and automated error diagnostics for reliable analysis.</li>
+                <li>Enabled non-technical users with conversational clarifications, versioned dashboard save/load, and reproducible logging.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        
+        <div class="education-item">
+            <div class="education-header">
+                <div class="institution">Institute of Infrastructure, Technology, Research, And Management</div>
+                <div>2021</div>
+            </div>
+            <div class="degree-grade">
+                <div>Bachelor Of Engineering</div>
+                <div>8.91</div>
+            </div>
+        </div>
+
+        <div class="education-item">
+            <div class="education-header">
+                <div class="institution">Gujarat Board</div>
+                <div>2017</div>
+            </div>
+            <div class="degree-grade">
+                <div>HSC</div>
+                <div>92.39</div>
+            </div>
+        </div>
+
+        <div class="education-item">
+            <div class="education-header">
+                <div class="institution">Gujarat Board</div>
+                <div>2015</div>
+            </div>
+            <div class="degree-grade">
+                <div>SSC</div>
+                <div>96.36</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Additional Course Certifications</div>
+        <ul class="certifications">
+            <li><span class="cert-name">Introduction to Corporate Finance</span> <span class="cert-provider">Coursera</span></li>
+            <li><span class="cert-name">AI for Everyone</span> <span class="cert-provider">Coursera</span></li>
+            <li><span class="cert-name">Machine Learning Foundations: A Case Study Approach</span> <span class="cert-provider">Coursera</span></li>
+            <li><span class="cert-name">Applied Machine Learning in Python</span> <span class="cert-provider">Coursera</span></li>
+        </ul>
+    </div>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Khokhar - Senior Product Analyst</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @page {
+            size: A4;
+            margin: 1.5cm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            font-size: 11pt;
+            line-height: 1.5;
+            color: #333;
+            background: #fff;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        .container {
+            background: #fff;
+            padding: 0;
+        }
+
+        /* Header - FIXED for print colors */
+        .header {
+            background: #2c3e50 !important;
+            color: white !important;
+            padding: 30px;
+            text-align: center;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+            color-adjust: exact !important;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+            color: white !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .title {
+            font-size: 16px;
+            font-weight: 300;
+            margin-bottom: 20px;
+            color: #ecf0f1 !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 12px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: white !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .contact-item span {
+            color: white !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        /* Main Content - Changed to 65:35 ratio */
+        .main-content {
+            display: grid;
+            grid-template-columns: 65fr 35fr;
+            gap: 0;
+        }
+
+        .left-column {
+            padding: 30px;
+            background: #fff;
+            border-right: 2px solid #e9ecef;
+        }
+
+        .right-column {
+            padding: 30px;
+            background: #f8f9fa !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2c3e50 !important;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3498db !important;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        /* Summary - REDUCED font size */
+        .summary-text {
+            text-align: justify;
+            margin-bottom: 15px;
+            line-height: 1.6;
+            font-size: 10pt;
+        }
+
+        /* Profiles Section */
+        .profile-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            padding: 12px;
+            background: white !important;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .profile-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .profile-icon {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white !important;
+            font-size: 16px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .profile-icon.linkedin {
+            background: #0077b5 !important;
+        }
+
+        .profile-icon.github {
+            background: #333 !important;
+        }
+
+        .profile-icon.kaggle {
+            background: #20beff !important;
+        }
+
+        .profile-details {
+            flex: 1;
+        }
+
+        .profile-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 2px;
+            font-size: 11px;
+        }
+
+        .profile-url {
+            font-size: 9px;
+            color: #666;
+        }
+
+        /* Skills */
+        .skill-item {
+            margin-bottom: 15px;
+            padding: 12px;
+            background: white !important;
+            border-radius: 6px;
+            border-left: 4px solid #3498db !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .skill-category {
+            font-weight: 600;
+            color: #2c3e50 !important;
+            margin-bottom: 5px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .skill-list {
+            color: #555;
+            font-size: 10px;
+            line-height: 1.4;
+        }
+
+        /* Experience */
+        .job {
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+
+        .job-header {
+            margin-bottom: 12px;
+        }
+
+        .company {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3498db !important;
+            margin-bottom: 3px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .position {
+            font-size: 14px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .job-meta {
+            font-size: 10px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .client-info {
+            background: #e8f4f8 !important;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 8px 0;
+            border-left: 3px solid #3498db !important;
+            font-size: 11px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .client-title {
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .subsection-title {
+            font-weight: 600;
+            color: #2c3e50 !important;
+            margin: 12px 0 8px 0;
+            font-size: 12px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        ul {
+            margin-left: 18px;
+            margin-bottom: 8px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            font-size: 10px;
+            line-height: 1.4;
+        }
+
+        /* Experience and Projects - INCREASED font size */
+        .job li,
+        .project li {
+            font-size: 11px;
+            line-height: 1.5;
+        }
+
+        .highlight {
+            color: #3498db !important;
+            font-weight: 600;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        /* Projects */
+        .project {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .project-name {
+            font-weight: 700;
+            color: #2c3e50;
+            font-size: 13px;
+        }
+
+        .project-link {
+            color: #3498db !important;
+            text-decoration: none;
+            font-size: 10px;
+            font-weight: 600;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        /* Education */
+        .education-item {
+            margin-bottom: 15px;
+            padding: 12px;
+            background: #ffffff !important;
+            border-radius: 6px;
+            border-left: 4px solid #27ae60 !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .institution {
+            font-weight: 600;
+            color: #27ae60 !important;
+            font-size: 11px;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .year {
+            font-size: 10px;
+            color: #666;
+        }
+
+        .degree-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10px;
+            color: #555;
+        }
+
+        /* Certifications */
+        .cert-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding: 8px;
+            background: #fff3cd !important;
+            border-radius: 4px;
+            border-left: 3px solid #ffc107 !important;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .cert-name {
+            font-size: 10px;
+            color: #333;
+        }
+
+        .cert-provider {
+            font-size: 9px;
+            color: #f39c12 !important;
+            font-weight: 600;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        /* Print Optimization - ENHANCED for color printing */
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            body {
+                font-size: 10pt;
+                line-height: 1.4;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .container {
+                max-width: 100%;
+            }
+
+            .header {
+                background: #2c3e50 !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .header * {
+                color: white !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .section {
+                margin-bottom: 20px;
+            }
+
+            .job, .project {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .section-title {
+                page-break-after: avoid;
+                color: #2c3e50 !important;
+                border-bottom-color: #3498db !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .right-column {
+                background: #f8f9fa !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .profile-item:hover {
+                transform: none;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            }
+
+            /* Force all colored elements to print with colors */
+            .company, .highlight, .project-link {
+                color: #3498db !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .institution {
+                color: #27ae60 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .cert-provider {
+                color: #f39c12 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .subsection-title {
+                color: #2c3e50 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            /* Maintain font size adjustments in print */
+            .summary-text {
+                font-size: 9pt;
+            }
+
+            .job li,
+            .project li {
+                font-size: 10pt;
+            }
+
+            /* Force background colors */
+            .skill-item, .education-item, .cert-item, .client-info, .profile-item, .profile-icon {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="name">SARTHAK KHOKHAR</h1>
+            <p class="title">Senior Product Analyst</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>khokhar.sarthak.k1412@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+91-8849256374</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Bangalore, India</span>
+                </div>
+                <div class="contact-item">
+                    <span>🔗</span>
+                    <span>linkedin.com/in/sarthak-khokhar</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Column (65%) -->
+            <div class="left-column">
+                <!-- Summary -->
+                <div class="section">
+                    <h2 class="section-title">Summary</h2>
+                    <p class="summary-text">
+                        Experienced Product Analyst at Start.io, a leading Ad-Tech company. Specializing in data analytics, modelling, and visualization with 4 years of experience. Proficient in statistical analysis, A/B testing, ETL processes, and developing dashboards using SQL, Python (Pandas), Excel, and Tableau. Known for strong problem-solving skills and meeting deadlines in high-pressure environments.
+                    </p>
+                </div>
+
+                <!-- Experience -->
+                <div class="section">
+                    <h2 class="section-title">Experience</h2>
+                    
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="company">START.IO</div>
+                            <div class="position">Senior Product Analyst</div>
+                            <div class="job-meta">Tel Aviv, Israel • Remote | Oct 2023 – Till now</div>
+                        </div>
+                        
+                        <div class="subsection-title">Responsibilities:</div>
+                        <ul>
+                            <li>Collaborated with <span class="highlight">Data Science, Product managers, and Engineering teams</span> to implement algorithms and develop features via <span class="highlight">A/B testing</span>, improving the RTB protocol and driving product innovation.</li>
+                            <li>Designed <span class="highlight">Tableau</span> dashboards and alerts integrated with <span class="highlight">Jenkins and data pipelines (ETL)</span> to monitor key business metrics, troubleshoot issues, and ensure data accuracy.</li>
+                            <li>Took initiative to recommend and design analytical tools, like <span class="highlight">A/B test automation</span>, to aid product managers in making data-driven decisions and improving operations.</li>
+                        </ul>
+
+                        <div class="subsection-title">Key Achievements:</div>
+                        <ul>
+                            <li>Led an A/B test for multi-size ad support feature, driving a <span class="highlight">15% uplift in revenue and 17% profit increase</span>; delivered actionable advertiser-level insights by excluding underperformers, ensuring scalable rollout.</li>
+                            <li>Identified loss-making apps through performance analysis and implemented blocking strategies, resulting in <span class="highlight">5%-7% cost savings</span> and improved overall campaign profitability.</li>
+                            <li>Initiated the update of the quarterly revenue method, enhancing finance team planning with a fbProphet model achieving <span class="highlight">72% R2 and 4.8% MAPE</span>.</li>
+                            <li>Proposed a product to empower publishers, leveraging consulting industry experience, fostering a win-win situation for publishers and start.io.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="company">KANTAR</div>
+                            <div class="position">Senior Business Analyst • Team Lead</div>
+                            <div class="job-meta">Bangalore, India | Oct 2021 – Oct 2023</div>
+                        </div>
+
+                        <div class="client-info">
+                            <div class="client-title">Client: Car Manufacturer, USA</div>
+                            <div>Technologies: Python (Pandas, Numpy), Excel, Power BI, R-Studio, Machine learning</div>
+                        </div>
+                        
+                        <div class="subsection-title">Responsibilities:</div>
+                        <ul>
+                            <li>Proficient in <span class="highlight">ETL</span> using <span class="highlight">SQL, Alteryx, Python, and Pandas</span> with effective time management, task prioritization, and meeting deadlines.</li>
+                            <li>Skilled in conducting <span class="highlight">Time Series Analysis</span> using Machine Learning techniques such as Linear Regression and Logistic Regression, and significance testing to evaluate the impact of marketing and promotional activities on sales.</li>
+                            <li>Develop automated dashboards in <span class="highlight">MS Excel and Power BI</span>, enhancing operational efficiency and time management.</li>
+                            <li>Proficient in A/B testing to assess media impact on sales, facilitating data-driven decision-making.</li>
+                            <li>Experienced in managing end-to-end analytics projects, optimizing media strategies, and maximizing sales through data-driven insights, statistical analysis, experimentation, test design, and structured solution development.</li>
+                        </ul>
+
+                        <div class="subsection-title">Key Achievements:</div>
+                        <ul>
+                            <li>Contributed to a <span class="highlight">43.73% increase in sales and revenue</span> and a <span class="highlight">49.57% growth in EBITDA</span> in Q3 2021 by developing and presenting visualization dashboards to clients.</li>
+                            <li>Created a time-saving product, reducing operational time by <span class="highlight">75%</span> and improving team efficiency and accuracy.</li>
+                            <li>Led a team to optimize processes using new-age technologies such as Python, SQL, Excel VBA, and R Studio, resulting in a reduction of team size from <span class="highlight">8 to 6 members</span> and increased efficiency.</li>
+                            <li>Expertise in SQL, data visualization, project management, large datasets, Python analysis, and advanced Excel. Effective communication and collaboration.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education - MOVED TO LEFT COLUMN BELOW EXPERIENCE -->
+                <div class="section">
+                    <h2 class="section-title">Education</h2>
+                    
+                    <div class="education-item">
+                        <div class="education-header">
+                            <div class="institution">Institute of Infrastructure, Technology, Research, and Management</div>
+                            <div class="year">2021</div>
+                        </div>
+                        <div class="degree-info">
+                            <span>Bachelor Of Engineering</span>
+                            <span>CGPA: 8.91</span>
+                        </div>
+                    </div>
+                    
+                    <div class="education-item">
+                        <div class="education-header">
+                            <div class="institution">Gujarat Board</div>
+                            <div class="year">2017</div>
+                        </div>
+                        <div class="degree-info">
+                            <span>HSC</span>
+                            <span>PR: 92.39</span>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-header">
+                            <div class="institution">Gujarat Board</div>
+                            <div class="year">2015</div>
+                        </div>
+                        <div class="degree-info">
+                            <span>SSC</span>
+                            <span>PR: 96.36</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="section">
+                    <h2 class="section-title">Certifications</h2>
+                    
+                    <div class="cert-item">
+                        <span class="cert-name">Introduction to Corporate Finance</span>
+                        <span class="cert-provider">Coursera</span>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <span class="cert-name">AI for Everyone</span>
+                        <span class="cert-provider">Coursera</span>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <span class="cert-name">Machine Learning Foundations: A Case Study Approach</span>
+                        <span class="cert-provider">Coursera</span>
+                    </div>
+                    
+                    <div class="cert-item">
+                        <span class="cert-name">Applied Machine Learning in Python</span>
+                        <span class="cert-provider">Coursera</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column (35%) -->
+            <div class="right-column">
+                <!-- Profiles -->
+                <div class="section">
+                    <h2 class="section-title">Profiles</h2>
+                    
+                    <a href="https://www.linkedin.com/in/sarthak-khokhar/" class="profile-item" target="_blank">
+                        <div class="profile-icon linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <div class="profile-details">
+                            <div class="profile-name">LinkedIn</div>
+                            <div class="profile-url">linkedin.com/in/sarthak-khokhar</div>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/SarthakK337" class="profile-item" target="_blank">
+                        <div class="profile-icon github">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="profile-details">
+                            <div class="profile-name">GitHub</div>
+                            <div class="profile-url">github.com/SarthakK337</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.kaggle.com/sarthakkhokhar" class="profile-item" target="_blank">
+                        <div class="profile-icon kaggle">
+                            <i class="fab fa-kaggle"></i>
+                        </div>
+                        <div class="profile-details">
+                            <div class="profile-name">Kaggle</div>
+                            <div class="profile-url">kaggle.com/sarthakkhokhar</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Skills -->
+                <div class="section">
+                    <h2 class="section-title">Skills</h2>
+                    
+                    <div class="skill-item">
+                        <div class="skill-category">Languages</div>
+                        <div class="skill-list">SQL, Python (Pandas, Numpy), Excel (pivot tables, VLook-up, graphs), DAX, Excel VBA, R Studio, GenAI, Agentic-AI</div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-category">Visualization</div>
+                        <div class="skill-list">MS Excel, Tableau, Python(Matplotlib, Dash), Power BI</div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-category">Tools</div>
+                        <div class="skill-list">Vertica, DBeaver, Jupyter Notebook, Gitlab, Github, Jenkins, Pycharm</div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-category">ML Models</div>
+                        <div class="skill-list">Linear Regression, ARIMA, SARIMA, Prophet, XGBoost</div>
+                    </div>
+                </div>
+
+                <!-- Projects -->
+                <div class="section">
+                    <h2 class="section-title">Projects</h2>
+                    
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-name">Data Analyst - AI Agent</div>
+                            <a href="https://deepsight.streamlit.app/" class="project-link">Web App</a>
+                        </div>
+                        <ul>
+                            <li>Created a <span class="highlight">self-service conversational analytics platform</span> that enabled non-technical users to analyze datasets via natural language, reducing reliance on manual SQL/Python queries.</li>
+                            <li>Accelerated data-driven decision making by integrating LLM-powered agents for query clarification, automated code generation, and interactive dashboard creation.</li>
+                            <li>Improved analysis efficiency and accuracy through automated data validation, session state management, and reproducible logging of all interactions.</li>
+                            <li>Delivered a scalable framework that democratizes data insights, empowering stakeholders to quickly explore patterns and generate actionable insights from raw CSV data.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-name">Dashboard Builder - AI Agent</div>
+                            <a href="https://dashbuilder.streamlit.app/" class="project-link">Web App</a>
+                        </div>
+                        <ul>
+                            <li>Built a Streamlit multimodal analytics app (Dashboard / Assistant / Analyst) that converts CSVs into interactive dashboards, runnable analyses, or natural-language answers</li>
+                            <li>Integrated Gemini LLM to auto-generate mode-specific Python/Plotly code and data insights with session-state context.</li>
+                            <li>Implemented data validation, type detection, sandboxed code execution, and automated error diagnostics for reliable analysis.</li>
+                            <li>Enabled non-technical users with conversational clarifications, versioned dashboard save/load, and reproducible logging.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+    

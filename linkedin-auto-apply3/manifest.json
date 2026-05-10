@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Simple LinkedIn Auto Apply",
+  "version": "1.0",
+  "description": "Simple auto-apply for LinkedIn jobs",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.linkedin.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.linkedin.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

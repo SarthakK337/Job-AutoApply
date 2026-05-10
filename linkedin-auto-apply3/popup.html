@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { 
+            width: 300px; 
+            padding: 15px; 
+            font-family: Arial, sans-serif; 
+            margin: 0;
+        }
+        input, textarea, button { 
+            width: 100%; 
+            margin: 5px 0; 
+            padding: 8px; 
+            box-sizing: border-box; 
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button { 
+            background: #0073b1; 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+            font-weight: bold;
+        }
+        button:hover { 
+            background: #005885; 
+        }
+        .section { 
+            margin-bottom: 15px; 
+            padding-bottom: 15px; 
+            border-bottom: 1px solid #eee; 
+        }
+        label { 
+            font-weight: bold; 
+            display: block; 
+            margin-bottom: 3px; 
+        }
+        #status { 
+            text-align: center; 
+            padding: 5px; 
+            margin: 10px 0; 
+            border-radius: 4px; 
+            background: #e3f2fd; 
+            font-size: 12px;
+        }
+        h2 {
+            margin-top: 0;
+            color: #0073b1;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h2>LinkedIn Auto Apply</h2>
+    
+    <div class="section">
+        <label>Gemini API Key:</label>
+        <input type="password" id="apiKey" placeholder="Enter API key">
+    </div>
+    
+    <div class="section">
+        <label>Resume Text:</label>
+        <textarea id="resume" rows="4" placeholder="Paste your resume content here..."></textarea>
+    </div>
+    
+    <div class="section">
+        <label>Personal Info:</label>
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="tel" id="phone" placeholder="Phone">
+    </div>
+    
+    <label>Applications to Send:</label>
+    <input type="number" id="count" value="5" min="1" max="20">
+    
+    <div id="status">Ready</div>
+    
+    <button id="save">Save Settings</button>
+    <button id="start">Start Auto Apply</button>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

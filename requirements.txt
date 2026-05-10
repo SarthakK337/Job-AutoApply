@@ -1,0 +1,27 @@
+# Core automation
+selenium
+webdriver-manager
+playwright
+
+# AI
+google-generativeai
+google-genai
+langchain-google-genai
+
+# Job scraping
+python-jobspy
+linkedin-jobs-scraper
+
+# PDF / resume
+pymupdf
+Pillow
+
+# Data
+pandas
+
+# Web
+requests
+
+# Utils
+python-dotenv
+json-repair
